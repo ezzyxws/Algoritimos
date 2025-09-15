@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bai+Jamjuree:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;1,200;1,300;1,400;1,500;1,600;1,700&display=swap" rel="stylesheet">
+    <title>Enfrentando o Vilão</title>
+</head>
+<body>
+    <main>
+        <div class="passo ativo" id="passo-0">
+            <p>Na cidade onde você vive, rumores circulam sobre um vilão misterioso que vem espalhando o caos e o medo. Certo dia, você encontra um bilhete enigmático que pode levar ao seu esconderijo. Agora, você precisa decidir como começar essa jornada.</p>
+            <button class="btn-proximo" data-proximo="1">Investigar no centro da cidade</button>
+            <button class="btn-proximo" data-proximo="2">Seguir as pistas nos arredores</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <p>No centro da cidade, você descobre rastros de destruição e símbolos deixados pelo vilão. Uma pista indica que ele pode estar planejando algo em um arranha-céu.</p>
+            <button class="btn-proximo" data-proximo="3">Subir até o topo do prédio</button>
+            <button class="btn-proximo" data-proximo="4">Desistir e voltar para casa</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <p>Nos arredores, você encontra um galpão abandonado. Dentro dele há duas portas com marcas estranhas. Qual delas você escolhe?</p>
+            <button class="btn-proximo" data-proximo="5">Entrar pela porta da esquerda</button>
+            <button class="btn-proximo" data-proximo="6">Entrar pela porta da direita</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <p>No topo do arranha-céu, você encontra uma mensagem secreta que revela o próximo passo: o vilão está se escondendo nos esgotos da cidade.</p>
+            <button class="btn-proximo" data-proximo="7">Seguir para os esgotos</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <p>Você decide que a missão é perigosa demais e volta para casa. Mas, no fundo, sempre se pergunta o que teria acontecido se tivesse enfrentado o vilão.</p>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <p>Na porta da esquerda, você encontra um mapa indicando que o vilão está escondido nos esgotos da cidade.</p>
+            <button class="btn-proximo" data-proximo="7">Seguir para os esgotos</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <p>Na porta da direita, você cai em uma armadilha e perde tempo. Ao voltar, percebe que a pista estava na outra porta.</p>
+            <button class="btn-proximo" data-proximo="5">Voltar e tentar a outra porta</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <p>Nos esgotos, você encontra dois túneis. Um está iluminado por tochas, o outro é escuro e silencioso.</p>
+            <button class="btn-proximo" data-proximo="9">Seguir pelo túnel iluminado</button>
+            <button class="btn-proximo" data-proximo="10">Seguir pelo túnel escuro</button>
+        </div>
+
+        <div class="passo" id="passo-9">
+            <p>No túnel iluminado, você encontra o esconderijo do vilão, cheio de equipamentos e planos sombrios. Ele aparece diante de você!</p>
+            <button class="btn-proximo" data-proximo="11">Enfrentar o vilão</button>
+        </div>
+
+        <div class="passo" id="passo-10">
+            <p>No túnel escuro, você acaba em um beco sem saída. Não há sinal do vilão por aqui.</p>
+            <button class="btn-proximo" data-proximo="9">Retornar e tentar o outro túnel</button>
+        </div>
+
+        <div class="passo" id="passo-11">
+            <p>Você enfrenta o vilão em uma batalha intensa. Com coragem e inteligência, consegue derrotá-lo e salvar a cidade. Agora, todos reconhecem sua bravura.</p>
+        </div>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
